@@ -161,6 +161,9 @@ section{padding:100px 0;position:relative}
 .video-cover:hover .play{transform:scale(1.08)}
 .video-cover .play svg{width:34px;height:34px}
 .video figcaption{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:1rem;color:#d9d9d9;margin-top:12px}
+.video-wide{max-width:760px;margin:40px auto 0}
+.video-wide video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--char-3)}
+.video-wide figcaption{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-size:1rem;color:#d9d9d9;margin-top:12px}
 @media (max-width:860px){.video-row{grid-template-columns:minmax(0,260px)}}
 
 /* ---------- ABOUT ---------- */
